@@ -78,26 +78,6 @@ How may I help you?
 3. Exit
 ```
 
----
-
-## 🖼️ Screenshots
-
-> Add your own screenshots inside a `/screenshots` folder and update these placeholders.
-
-### **Main Menu**
-```
-[ screenshot here ]
-```
-
-### **Available Bikes**
-```
-[ screenshot here ]
-```
-
-### **Return Workflow**
-```
-[ screenshot here ]
-```
 
 ---
 
@@ -108,8 +88,8 @@ bike-rental-shop/
 │
 ├── bike-shop.sh        # Main Bash application
 ├── schema.sql          # Database schema + seed data
-├── README.md           # Project documentation
-└── screenshots/        # (Optional) Images for your README
+└──README.md           # Project documentation
+ 
 ```
 
 ---
